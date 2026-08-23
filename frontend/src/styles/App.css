@@ -552,7 +552,7 @@ body {
 .logout-btn {
   border: 1px solid rgb(232, 182, 232);
   border-radius: 8px;
-  padding: 8px 16px;
+  padding: 13px 16px;
   background: #FFFFFF;
   color: #6D2946;
   font-size: 0.85rem;
@@ -830,5 +830,43 @@ body {
 
   .todo-item {
     overflow-x: hidden;
+  }
+}
+
+
+.todo-list {
+  max-height: none !important;
+  overflow-y: visible !important;
+}
+
+.btn-edit,
+.btn-delete,
+.btn-save,
+.btn-cancel {
+  padding: 13px 16px !important;
+}
+
+.form-stacked button {
+    padding: 13px 20px;
+}
+
+@media (max-width: 700px) {
+  .navbar-links {
+    gap: 7px;
+    flex-wrap: nowrap;
+    width: 100%;
+  }
+
+  .nav-link {
+    padding: 10px 15px;
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 400px) {
+  .nav-link {
+    padding: 10px 15px;
+    font-size: 0.78rem;
   }
 }
